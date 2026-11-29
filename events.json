@@ -1,34 +1,44 @@
 {
-  "updated": 1795919606,
+  "updated": 1795950193,
   "events": [
     {
-      "date": "2026-11-23T09:45:00-05:00",
-      "title": "Flash Manufacturing PMI",
+      "date": "2026-12-01T10:00:00-05:00",
+      "title": "ISM Manufacturing PMI",
       "impact": "Medium"
     },
     {
-      "date": "2026-11-23T09:45:00-05:00",
-      "title": "Flash Services PMI",
+      "date": "2026-12-01T10:00:00-05:00",
+      "title": "JOLTS Job Openings",
       "impact": "Medium"
     },
     {
-      "date": "2026-11-24T10:00:00-05:00",
-      "title": "CB Consumer Confidence",
+      "date": "2026-12-03T10:00:00-05:00",
+      "title": "ISM Services PMI",
       "impact": "Medium"
     },
     {
-      "date": "2026-11-25T08:30:00-05:00",
-      "title": "Core PCE Price Index m/m",
+      "date": "2026-12-04T08:30:00-05:00",
+      "title": "Average Hourly Earnings m/m",
       "impact": "High"
     },
     {
-      "date": "2026-11-25T08:30:00-05:00",
-      "title": "Prelim GDP q/q",
+      "date": "2026-12-04T08:30:00-05:00",
+      "title": "Non-Farm Employment Change",
       "impact": "High"
     },
     {
-      "date": "2026-11-25T08:30:00-05:00",
-      "title": "Prelim GDP Price Index q/q",
+      "date": "2026-12-04T08:30:00-05:00",
+      "title": "Unemployment Rate",
+      "impact": "High"
+    },
+    {
+      "date": "2026-12-04T10:00:00-05:00",
+      "title": "Prelim UoM Consumer Sentiment",
+      "impact": "Medium"
+    },
+    {
+      "date": "2026-12-04T10:00:00-05:00",
+      "title": "Prelim UoM Inflation Expectations",
       "impact": "Medium"
     }
   ]
