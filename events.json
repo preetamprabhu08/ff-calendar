@@ -1,44 +1,49 @@
 {
-  "updated": 1796530421,
+  "updated": 1796564564,
   "events": [
     {
-      "date": "2026-12-01T10:00:00-05:00",
-      "title": "ISM Manufacturing PMI",
-      "impact": "Medium"
-    },
-    {
-      "date": "2026-12-01T10:00:00-05:00",
-      "title": "JOLTS Job Openings",
-      "impact": "Medium"
-    },
-    {
-      "date": "2026-12-03T10:00:00-05:00",
-      "title": "ISM Services PMI",
-      "impact": "Medium"
-    },
-    {
-      "date": "2026-12-04T08:30:00-05:00",
-      "title": "Average Hourly Earnings m/m",
+      "date": "2026-12-09T14:00:00-05:00",
+      "title": "Federal Funds Rate",
       "impact": "High"
     },
     {
-      "date": "2026-12-04T08:30:00-05:00",
-      "title": "Non-Farm Employment Change",
+      "date": "2026-12-09T14:00:00-05:00",
+      "title": "FOMC Economic Projections",
       "impact": "High"
     },
     {
-      "date": "2026-12-04T08:30:00-05:00",
-      "title": "Unemployment Rate",
+      "date": "2026-12-09T14:00:00-05:00",
+      "title": "FOMC Statement",
       "impact": "High"
     },
     {
-      "date": "2026-12-04T10:00:00-05:00",
-      "title": "Prelim UoM Consumer Sentiment",
-      "impact": "Medium"
+      "date": "2026-12-09T14:30:00-05:00",
+      "title": "FOMC Press Conference",
+      "impact": "High"
     },
     {
-      "date": "2026-12-04T10:00:00-05:00",
-      "title": "Prelim UoM Inflation Expectations",
+      "date": "2026-12-10T08:30:00-05:00",
+      "title": "Core CPI m/m",
+      "impact": "High"
+    },
+    {
+      "date": "2026-12-10T08:30:00-05:00",
+      "title": "Core CPI y/y",
+      "impact": "High"
+    },
+    {
+      "date": "2026-12-10T08:30:00-05:00",
+      "title": "CPI m/m",
+      "impact": "High"
+    },
+    {
+      "date": "2026-12-10T08:30:00-05:00",
+      "title": "CPI y/y",
+      "impact": "High"
+    },
+    {
+      "date": "2026-12-11T14:00:00-05:00",
+      "title": "FOMC Member Waller Speaks",
       "impact": "Medium"
     }
   ]
