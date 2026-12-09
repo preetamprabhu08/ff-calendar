@@ -1,6 +1,11 @@
 {
-  "updated": 1796740398,
+  "updated": 1796778000,
   "events": [
+    {
+      "date": "2026-12-08T09:30:00-05:00",
+      "title": "Treasury Sec Bessent Speaks",
+      "impact": "Medium"
+    },
     {
       "date": "2026-12-09T14:00:00-05:00",
       "title": "Federal Funds Rate",
