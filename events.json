@@ -1,54 +1,39 @@
 {
-  "updated": 1797098243,
+  "updated": 1797146968,
   "events": [
     {
-      "date": "2026-12-08T09:30:00-05:00",
-      "title": "Treasury Sec Bessent Speaks",
+      "date": "2026-12-15T08:30:00-05:00",
+      "title": "Core PPI m/m",
+      "impact": "High"
+    },
+    {
+      "date": "2026-12-15T08:30:00-05:00",
+      "title": "PPI m/m",
+      "impact": "High"
+    },
+    {
+      "date": "2026-12-16T08:30:00-05:00",
+      "title": "Core Retail Sales m/m",
+      "impact": "High"
+    },
+    {
+      "date": "2026-12-16T08:30:00-05:00",
+      "title": "Retail Sales m/m",
+      "impact": "High"
+    },
+    {
+      "date": "2026-12-17T08:30:00-05:00",
+      "title": "Philly Fed Manufacturing Index",
       "impact": "Medium"
     },
     {
-      "date": "2026-12-09T14:00:00-05:00",
-      "title": "Federal Funds Rate",
-      "impact": "High"
+      "date": "2026-12-18T10:00:00-05:00",
+      "title": "Revised UoM Consumer Sentiment",
+      "impact": "Medium"
     },
     {
-      "date": "2026-12-09T14:00:00-05:00",
-      "title": "FOMC Economic Projections",
-      "impact": "High"
-    },
-    {
-      "date": "2026-12-09T14:00:00-05:00",
-      "title": "FOMC Statement",
-      "impact": "High"
-    },
-    {
-      "date": "2026-12-09T14:30:00-05:00",
-      "title": "FOMC Press Conference",
-      "impact": "High"
-    },
-    {
-      "date": "2026-12-10T08:30:00-05:00",
-      "title": "Core CPI m/m",
-      "impact": "High"
-    },
-    {
-      "date": "2026-12-10T08:30:00-05:00",
-      "title": "Core CPI y/y",
-      "impact": "High"
-    },
-    {
-      "date": "2026-12-10T08:30:00-05:00",
-      "title": "CPI m/m",
-      "impact": "High"
-    },
-    {
-      "date": "2026-12-10T08:30:00-05:00",
-      "title": "CPI y/y",
-      "impact": "High"
-    },
-    {
-      "date": "2026-12-11T14:00:00-05:00",
-      "title": "FOMC Member Waller Speaks",
+      "date": "2026-12-18T10:00:00-05:00",
+      "title": "Revised UoM Inflation Expectations",
       "impact": "Medium"
     }
   ]
