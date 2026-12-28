@@ -1,6 +1,11 @@
 {
-  "updated": 1798452887,
+  "updated": 1798491325,
   "events": [
+    {
+      "date": "2026-12-28T09:30:00-05:00",
+      "title": "President Trump Speaks",
+      "impact": "Medium"
+    },
     {
       "date": "2026-12-30T14:00:00-05:00",
       "title": "FOMC Meeting Minutes",
